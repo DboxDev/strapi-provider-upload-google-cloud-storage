@@ -72,13 +72,10 @@ export default {
         }
       },
       async delete(file: File) {
-        if (!file.url) {
-          return;
-        }
-
-        const fileName = file.url.replace(`${baseUrl}/`, '');
-        const bucket = GCS.bucket(config.bucketName);
         try {
+          const fileName =
+            (file.url || '').replace(`${baseUrl}/`, '') || `${file.hash}/${file.hash}${file.ext}`;
+          const bucket = GCS.bucket(config.bucketName);
           await bucket.file(fileName).delete();
         } catch (error) {
           if (error instanceof Error && 'code' in error && error.code === 404) {
