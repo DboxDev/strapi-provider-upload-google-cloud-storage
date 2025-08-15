@@ -1,5 +1,5 @@
 {
-  "name": "@strapi-community/strapi-provider-upload-google-cloud-storage",
+  "name": "@dboxdev/strapi-provider-upload-google-cloud-storage",
   "version": "5.0.4",
   "description": "Community Google Cloud Storage Provider for Strapi Upload",
   "keywords": [
@@ -16,7 +16,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/strapi-community/strapi-provider-upload-google-cloud-storage.git"
+    "url": "git+ssh://git@github.com/DboxDev/strapi-provider-upload-google-cloud-storage.git"
   },
   "license": "MIT",
   "author": {
